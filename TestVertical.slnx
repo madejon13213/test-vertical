@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TestVertical.Api/TestVertical.Api.csproj" />
+  <Project Path="TestVertical.Core/TestVertical.Core.csproj" />
+  <Project Path="TestVertical.Infrastructure/TestVertical.Infrastructure.csproj" />
+</Solution>
