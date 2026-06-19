@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj",
+      "projectUniqueName": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj",
       "projectName": "TestVertical.Core",
-      "projectPath": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj",
+      "projectPath": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj",
       "packagesPath": "C:\\Users\\jrmad\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Core\\obj\\",
+      "outputPath": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Core\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jrmad\\AppData\\Roaming\\NuGet\\NuGet.Config"

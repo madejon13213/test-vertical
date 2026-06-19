@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using TestVertical.Core.Interfaces;
+using TestVertical.Core.Services; // <-- Asegúrate de que este using esté aquí
 using TestVertical.Infrastructure;
 using TestVertical.Infrastructure.Repositories;
 
@@ -22,6 +23,9 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 // Registrar nuestro Repositorio de Usuarios usando ciclo de vida Scoped
 builder.Services.AddScoped<IUserRepository, UserRepository>();
+
+// ¡AQUÍ ESTÁ!: Registrar nuestro Servicio de Lógica de Negocio
+builder.Services.AddScoped<IUserService, UserService>();
 
 
 var app = builder.Build(); // <--- Aquí termina la configuración de servicios

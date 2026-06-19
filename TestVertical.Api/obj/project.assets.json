@@ -2246,11 +2246,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Api\\TestVertical.Api.csproj",
+      "projectUniqueName": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Api\\TestVertical.Api.csproj",
       "projectName": "TestVertical.Api",
-      "projectPath": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Api\\TestVertical.Api.csproj",
+      "projectPath": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Api\\TestVertical.Api.csproj",
       "packagesPath": "C:\\Users\\jrmad\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Api\\obj\\",
+      "outputPath": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jrmad\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -2266,11 +2266,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj": {
-              "projectPath": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj"
+            "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj": {
+              "projectPath": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Core\\TestVertical.Core.csproj"
             },
-            "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Infrastructure\\TestVertical.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\jrmad\\Desktop\\test vertical\\TestVertical.Infrastructure\\TestVertical.Infrastructure.csproj"
+            "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Infrastructure\\TestVertical.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\jrmad\\Desktop\\Test-vertical\\test vertical\\TestVertical.Infrastructure\\TestVertical.Infrastructure.csproj"
             }
           }
         }
